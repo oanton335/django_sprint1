@@ -50,7 +50,7 @@
               Дата: {{ post.date }}
             </li>
             <li>
-              Категория: <a href="{% url 'blog:category_posts' post.category_slug %}">{{ post.category }}</a>
+              Категория: {{ post.category }}
             </li>
           </ul>
           
