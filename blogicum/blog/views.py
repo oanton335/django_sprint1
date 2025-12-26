@@ -2,7 +2,7 @@ from django.shortcuts import render
 
 posts = [
     {
-        'id': 1,
+        'id': 0,
         'location': 'Остров отчаянья',
         'pub_date': '25 октября 1659 года',
         'category': 'not-my-day',
@@ -15,7 +15,7 @@ posts = [
                 который назвал островом Отчаяния.''',
     },
     {
-        'id': 2,
+        'id': 1,
         'location': 'Остров отчаянья',
         'pub_date': '1 октября 1659 года',
         'category': 'not-my-day',
@@ -32,7 +32,7 @@ posts = [
                 гиблого места.''',
     },
     {
-        'id': 3,
+        'id': 2,
         'location': 'Остров отчаянья',
         'pub_date': '30 сентября 1659 года',
         'category': 'travel',
