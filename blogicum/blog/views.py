@@ -48,7 +48,8 @@ posts = [
 
 
 def index(request):
-    context = {'posts': posts}
+    reversed_posts = list(reversed(posts))
+    context = {'posts': reversed_posts}
     return render(request, 'blog/index.html', context)
 
 
@@ -58,6 +59,11 @@ def post_detail(request, id):
         if p['id'] == id:
             post = p
             break
+
+    if post is None:
+        from django.http import Http404
+        raise Http404("Запись не найдена")
+
     context = {'post': post}
     return render(request, 'blog/detail.html', context)
 
