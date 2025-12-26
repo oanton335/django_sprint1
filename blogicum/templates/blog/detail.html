@@ -9,7 +9,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="{% static 'img/fav/favicon-32x32.png' %}">
     <link rel="icon" type="image/png" sizes="16x16" href="{% static 'img/fav/favicon-16x16.png' %}">
     <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
-    <title>{{ post.location }}. {{ post.pub_date }}</title>
+    <title>{{ post.location }}. {{ post.date }}</title>
   </head>
   <body>	   
     <header>
@@ -47,7 +47,7 @@
               Место: {{ post.location }}
             </li>
             <li>
-              Дата: {{ post.pub_date }}
+              Дата: {{ post.date }}
             </li>
             <li>
               Категория: <a href="{% url 'blog:category_posts' post.category_slug %}">{{ post.category }}</a>
